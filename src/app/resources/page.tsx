@@ -1,5 +1,6 @@
 import { getCachedResourceDecks } from '@/lib/cached-queries';
-import ResourcesClient, { SlideDeck, STATIC_DECKS } from '@/components/ResourcesClient';
+import ResourcesClient from '@/components/ResourcesClient';
+import { SlideDeck, STATIC_DECKS } from '@/lib/static-decks';
 
 export const metadata = {
     title: 'Resource Hub | Curated Growth Decks & Frameworks',
@@ -17,7 +18,7 @@ export default async function ResourcesPage() {
     }
 
     // Merge dynamic decks (latest first) with the core static keynotes
-    const mergedDecks: SlideDeck[] = [...dynamicDecks, ...STATIC_DECKS];
+    const mergedDecks: SlideDeck[] = [...(dynamicDecks || []), ...STATIC_DECKS];
 
     return <ResourcesClient decks={mergedDecks} />;
 }

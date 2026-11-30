@@ -1,6 +1,6 @@
 import { unstable_cache } from 'next/cache';
 import { supabase } from '@/lib/supabase';
-import { SlideDeck } from '@/components/ResourcesClient';
+import { SlideDeck } from '@/lib/static-decks';
 
 export const getCachedCommunityStats = unstable_cache(
     async () => {
