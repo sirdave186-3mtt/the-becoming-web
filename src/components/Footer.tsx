@@ -5,7 +5,8 @@ import {
     MapPin,
     ExternalLink,
     Calendar,
-    FileText
+    FileText,
+    Lock
 } from 'lucide-react';
 
 export default function Footer() {
@@ -201,6 +202,16 @@ export default function Footer() {
                             <span>•</span>
                             <Link href="/policies#standards" className="hover:text-brand-gold transition">
                                 Standards
+                            </Link>
+                            <span>•</span>
+                            <Link
+                                href="/admin/resources"
+                                className="text-brand-muted/40 hover:text-brand-gold transition flex items-center gap-1"
+                                title="Resource Portal Administration"
+                                aria-label="Admin Portal"
+                            >
+                                <Lock className="w-2.5 h-2.5 opacity-60" />
+                                <span>Portal</span>
                             </Link>
                         </div>
                     </div>
