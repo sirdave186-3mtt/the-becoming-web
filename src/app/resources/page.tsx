@@ -1,8 +1,6 @@
 import { supabase } from '@/lib/supabase';
 import ResourcesClient, { SlideDeck, STATIC_DECKS } from '@/components/ResourcesClient';
 
-export const dynamic = 'force-dynamic';
-
 export const metadata = {
     title: 'Resource Hub | Curated Growth Decks & Frameworks',
     description:
